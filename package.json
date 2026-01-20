@@ -44,7 +44,9 @@
 		"publish:jsr": "jsr publish",
 		"publish:npm": "npm publish --provenance --access public"
 	},
-	"dependencies": {},
+	"dependencies": {
+		"zod": "^4.0.0"
+	},
 	"devDependencies": {
 		"jsr": "^0.13.5",
 		"oxfmt": "^0.24.0",
